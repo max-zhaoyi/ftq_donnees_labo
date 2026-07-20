@@ -52,6 +52,11 @@ Pour que Genie donne de bonnes réponses, annotez les tables après les avoir ch
 2. **`genie_instructions.txt`** — à coller dans le champ **« Instructions »** de
    l'espace Genie : langue, période des données, vocabulaire métier, jointures et
    tables à privilégier selon la question.
+3. **`functions.sql`** — fonctions UC (outils déterministes) que Genie peut
+   appeler pour les questions paramétrées (valeur moyenne à une date, visiteurs
+   uniques depuis une date, entrées nettes par mois, performance par canal).
+   Exécuter après `annotate.sql`, puis ajouter les fonctions comme outils dans
+   l'espace Genie.
 
 > Genie lit automatiquement les commentaires et les contraintes (couche Unity Catalog),
 > mais **pas** le fichier d'instructions ni les exemples de requêtes — ceux-ci se
