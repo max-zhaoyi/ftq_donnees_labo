@@ -1,0 +1,9 @@
+TransactionOrigine_ID,TransactionOrigine_Code,TransactionOrigineGroupe_Code,TransactionOrigineGroupe_Nom
+1,WEB,NUM,Numérique
+2,MOBILE,NUM,Numérique
+3,CENTRE_APPELS,ASS,Assisté
+4,REPRESENTANT,ASS,Assisté
+5,RAS_EMPLOYEUR,AUT,Automatisé
+6,PBA,AUT,Automatisé
+7,PAPIER,PAP,Papier
+8,PARTENAIRE,NUM,Numérique

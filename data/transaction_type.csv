@@ -1,0 +1,11 @@
+TransactionType_ID,TransactionType_Code,TransactionType_Nom,TransactionTypeCategorie_Code,TransactionTypeCategorie_Nom,TransactionTypeGroupe_Code,TransactionTypeGroupe_Nom,Est_Transaction_Transfert_de_Compte,Est_Transaction_Transfert_de_Produit
+1,PBA,Cotisation par prélèvement bancaire automatique,COT,Cotisation,ENT,Entrée de fonds,false,false
+10,FRAIS,Frais dadministration,FRA,Frais,SOR,Sortie de fonds,false,false
+2,FORFAITAIRE,Cotisation forfaitaire,COT,Cotisation,ENT,Entrée de fonds,false,false
+3,RAS,Cotisation par retenue sur le salaire,COT,Cotisation,ENT,Entrée de fonds,false,false
+4,RACHAT,Rachat régulier,RAC,Rachat,SOR,Sortie de fonds,false,false
+5,RACHAT_RAP,Rachat - Régime daccession à la propriété (RAP),RAC,Rachat,SOR,Sortie de fonds,false,false
+6,RACHAT_REEP,Rachat - Régime dencouragement à léducation permanente (REEP),RAC,Rachat,SOR,Sortie de fonds,false,false
+7,TRANSFERT_ENTRANT,Transfert entrant,TRF,Transfert,ENT,Entrée de fonds,true,true
+8,TRANSFERT_SORTANT,Transfert sortant,TRF,Transfert,SOR,Sortie de fonds,true,true
+9,ATTRIBUTION_REVENU,Attribution de revenu (distribution),REV,Revenu,ENT,Entrée de fonds,false,false
