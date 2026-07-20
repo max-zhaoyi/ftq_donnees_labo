@@ -42,4 +42,19 @@ et représentent les tables consommées par l'application et par Genie.
 | `app_seg_secteur.csv` | 12 | Segments par secteur d'activité |
 | `app_epargnant_public.csv` | 2 500 | Vue épargnant généralisée (région, tranche d'âge) |
 
+## Utilisation avec Genie (contexte / annotation)
+
+Pour que Genie donne de bonnes réponses, annotez les tables après les avoir chargées :
+
+1. **`annotate.sql`** — commentaires de tables/colonnes, contraintes PK/FK (jointures)
+   et exemples de requêtes. Ajustez `USE CATALOG` / `USE SCHEMA` en haut du fichier,
+   puis exécutez-le. Un bloc de chargement `read_files` (commenté) est fourni.
+2. **`genie_instructions.txt`** — à coller dans le champ **« Instructions »** de
+   l'espace Genie : langue, période des données, vocabulaire métier, jointures et
+   tables à privilégier selon la question.
+
+> Genie lit automatiquement les commentaires et les contraintes (couche Unity Catalog),
+> mais **pas** le fichier d'instructions ni les exemples de requêtes — ceux-ci se
+> collent manuellement dans l'espace Genie.
+
 _Données générées pour démonstration. Aucune donnée réelle d'épargnant._
